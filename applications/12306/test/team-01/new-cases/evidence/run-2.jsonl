@@ -1,0 +1,4 @@
+{"id":"08","status":"FAIL","expected":"Tue","actual":"Sun"}
+{"id":"09","status":"FAIL","expected":["P20261147"],"actual":["P20261147","P20269992"]}
+{"id":"10","status":"FAIL","expected":["Shanghai Hongqiao","Beijing South"],"actual":["Shanghai","Beijing"]}
+{"id":"13","status":"FAIL","expected":true,"actual":false,"controlType":"text"}
